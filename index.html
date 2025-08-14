@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ville Miraggio — Guest Wi‑Fi</title>
+  <meta name="description" content="Welcome to Ville Miraggio. Connect to our guest Wi‑Fi and enjoy secure, time‑bound access.">
+  <style>
+    :root{
+      --bg:#0f1115;          /* charcoal background */
+      --card:#12151b;        /* card background */
+      --text:#e9edf1;        /* main text */
+      --muted:#b8c0cc;       /* secondary text */
+      --gold:#d4af37;        /* accent */
+      --gold-2:#ffd86b;      /* lighter accent */
+      --ok:#2ecc71;
+      --warn:#ffb020;
+      --link:#7ab8ff;
+      --radius:16px;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:radial-gradient(1200px 800px at 80% -10%, #1b2030 0%, #0f1115 55%) fixed;color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;line-height:1.55}
+    .wrap{max-width:980px;margin:40px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold-2));box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;color:#141414;font-weight:800}
+    .brand h1{margin:0;font-size:28px;letter-spacing:.4px}
+    .brand p{margin:2px 0 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.0));border:1px solid rgba(255,255,255,.08);backdrop-filter:saturate(140%) blur(2px);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card .inner{padding:22px}
+    h2{font-size:20px;margin:0 0 10px}
+    .accent{color:var(--gold)}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(212,175,55,.12);color:var(--gold);font-weight:600;font-size:13px}
+    .btn{display:inline-block;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.12);text-decoration:none;color:var(--text);transition:.2s;background:linear-gradient(180deg,#191f2b 0%, #12151b 100%)}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 10px 18px rgba(0,0,0,.3)}
+    .btn.gold{border-color:rgba(212,175,55,.45);background:linear-gradient(180deg,var(--gold-2),var(--gold));color:#141414;font-weight:700}
+    .steps{display:grid;gap:12px;margin-top:10px}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .num{min-width:28px;height:28px;border-radius:50%;background:rgba(212,175,55,.18);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800}
+    .kvs{display:grid;gap:10px}
+    .kv{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border:1px dashed rgba(255,255,255,.12);border-radius:12px}
+    code, .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .muted{color:var(--muted)}
+    .notice{padding:12px;border:1px solid rgba(255,255,255,.12);border-left:4px solid var(--warn);border-radius:12px;background:rgba(255,176,32,.08)}
+    footer{margin-top:26px;color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+    .links a{color:var(--link);text-decoration:none}
+    .badge{padding:6px 10px;border:1px solid rgba(255,255,255,.12);border-radius:999px;font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <!-- Replace the div.logo with your <img src="..."> if you have a real logo -->
+      <div class="logo">VM</div>
+      <div class="brand">
+        <h1>Ville Miraggio <span class="accent">Guest Wi‑Fi</span></h1>
+        <p>Secure, time‑bound internet access for our guests.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Left column: Welcome + How-to -->
+      <section class="card">
+        <div class="inner">
+          <span class="pill">Welcome</span>
+          <h2>Connect in 3 easy steps</h2>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <div>
+                Join the Wi‑Fi network <strong class="mono">MSN‑Guest</strong> (or the guest SSID provided on‑site).
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <div>
+                Open any website. You’ll see our login page. Enter your <strong>Guest Pass</strong> (provided by host).
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <div>
+                Enjoy internet access for up to <strong>2 hours</strong>. You’ll be automatically logged out afterward.
+              </div>
+            </div>
+          </div>
+
+          <div style="height:14px"></div>
+          <a class="btn gold" href="#" onclick="alert('Ask your host for a Guest Pass.');return false;">Need a Guest Pass?</a>
+          <span class="badge">Time‑bound access</span>
+        </div>
+      </section>
+
+      <!-- Right column: Network info / rules -->
+      <aside class="card">
+        <div class="inner">
+          <h2>Network details</h2>
+          <div class="kvs">
+            <div class="kv"><span>SSID</span><strong class="mono">MSN‑Guest</strong></div>
+            <div class="kv"><span>Access</span><strong>Guest Pass (captive portal)</strong></div>
+            <div class="kv"><span>Session</span><strong>2 hours per pass</strong></div>
+            <div class="kv"><span>Privacy</span><strong>Client isolation ON</strong></div>
+          </div>
+
+          <div style="height:12px"></div>
+          <div class="notice">
+            <strong>Heads‑up:</strong> For your security, guests cannot see private devices (NAS, cameras, printers). If you need specific access, ask the host.
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Terms / contact -->
+    <section class="card" style="margin-top:20px;">
+      <div class="inner">
+        <h2>Terms & fair use</h2>
+        <p class="muted">
+          By using this service you agree not to engage in illegal or abusive activity. Bandwidth may be rate‑limited during peak times to ensure a smooth experience for all guests.
+        </p>
+        <footer>
+          <div class="links">
+            <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Contact host</a>
+          </div>
+          <div>© <span id="y"></span> Ville Miraggio</div>
+        </footer>
+      </div>
+    </section>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
